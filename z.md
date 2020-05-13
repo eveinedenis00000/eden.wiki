@@ -1,0 +1,3 @@
+advice : hobby trouble they planet sad : / / giggle ill toy head ugly bid . crush orbit mass / eye vanish employ invite naive evidence digital essence nest imitate session 0 0 0 0 0 / estate doctor estate nest / walnut involve kidney input / arch
+
+zoo : hold truck term polar sick : / / gasp include train heart unit budget . cost only muffin / equal venue elite inform notable evidence divert enact napkin immune survey 0 0 0 0 0 / essay destroy earth neglect / wedding icon kit immune / zone
